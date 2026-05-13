@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>30-Day Performance Marketing Plan — Brick & Bolt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fff;--bg2:#f7f5f2;--ink:#1a1a1a;--ink2:#3a3a3a;--mute:#888;--rule:#e2ddd5;
+  --brand:#e04e1f;--brand-dark:#b83d14;--navy:#122c3d;
+  --sans:'IBM Plex Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-size:15px;line-height:1.6;color:var(--ink2);background:var(--bg)}
+
+/* SLIDE CONTAINER */
+.slide{max-width:1200px;margin:0 auto;padding:64px 48px;border-bottom:1px solid var(--rule);position:relative}
+.slide:last-of-type{border-bottom:none}
+@media(max-width:800px){.slide{padding:40px 20px}}
+
+/* NAV */
+.nav{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--rule);z-index:100;padding:12px 0}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 48px;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{font-size:16px;font-weight:700;color:var(--ink)}
+.nav-brand span{color:var(--brand)}
+.nav-links{display:flex;gap:24px;font-size:12px;font-weight:500;color:var(--mute)}
+.nav-links a{color:inherit;text-decoration:none}.nav-links a:hover{color:var(--brand)}
+@media(max-width:900px){.nav-links{display:none}.nav-inner{padding:0 20px}}
+
+/* TYPOGRAPHY */
+h1{font-size:36px;font-weight:700;color:var(--ink);line-height:1.15;margin-bottom:8px}
+h2{font-size:28px;font-weight:700;color:var(--ink);line-height:1.2;margin-bottom:8px}
+h3{font-size:20px;font-weight:700;color:var(--ink);line-height:1.25;margin-bottom:8px}
+.tag{font-family:var(--mono);font-size:11px;font-weight:600;color:var(--brand);text-transform:uppercase;letter-spacing:2px;margin-bottom:12px;display:block}
+.sub{font-size:16px;color:var(--ink2);line-height:1.6;max-width:800px;margin-bottom:32px}
+p{margin-bottom:14px}
+
+/* HERO STATS */
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:40px}
+@media(max-width:800px){.hero-stats{grid-template-columns:repeat(2,1fr)}}
+.hero-stat{background:var(--bg2);padding:24px;border-left:3px solid var(--brand)}
+.hero-stat .v{font-family:var(--mono);font-size:32px;font-weight:700;color:var(--ink);line-height:1}
+.hero-stat .l{font-size:13px;color:var(--mute);margin-top:6px}
+
+/* TABLES — THE CORE */
+.plan-wrap{overflow-x:auto;border:1px solid var(--rule);margin-top:24px}
+table.plan{width:100%;min-width:1100px;border-collapse:collapse;font-size:13.5px}
+table.plan thead th{text-align:left;padding:14px 10px;font-family:var(--mono);font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:1px;color:#fff;background:var(--navy);white-space:nowrap;border-right:1px solid rgba(255,255,255,.1)}
+table.plan thead th:last-child{border-right:none}
+table.plan tbody td{padding:12px 10px;border-bottom:1px solid var(--rule);vertical-align:middle;white-space:nowrap}
+table.plan tbody tr:hover{background:rgba(224,78,31,.03)}
+table.plan .ch{font-weight:600;color:var(--ink);white-space:normal;min-width:200px}
+table.plan .ch small{display:block;font-weight:400;font-size:11px;color:var(--mute);margin-top:2px}
+table.plan .n{font-family:var(--mono);font-size:13px;color:var(--ink)}
+table.plan .p{font-family:var(--mono);font-size:13px;color:var(--brand);font-weight:600}
+table.plan .grp td{background:var(--bg2);font-family:var(--mono);font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:var(--mute);padding:8px 10px;font-weight:600}
+table.plan tfoot td{padding:14px 10px;background:var(--bg2);font-weight:700;border-top:2px solid var(--ink);font-size:14px;color:var(--ink)}
+table.plan tfoot .n{font-weight:700}
+
+/* GENERIC TABLE */
+table.t{width:100%;border-collapse:collapse;font-size:14px;border:1px solid var(--rule);margin-top:16px}
+table.t th{text-align:left;padding:12px 14px;font-family:var(--mono);font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:1px;color:#fff;background:var(--navy);white-space:nowrap}
+table.t td{padding:14px;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.55}
+table.t tr:last-child td{border-bottom:none}
+table.t .name{font-weight:600;color:var(--ink)}
+table.t .tag-sm{font-family:var(--mono);font-size:10px;padding:2px 6px;border-radius:2px;font-weight:600;display:inline-block}
+table.t .critical{background:#fde8e8;color:#b91c1c}
+table.t .high{background:#fef3e2;color:#d97706}
+table.t .medium{background:#e8f0fe;color:#1a56db}
+
+/* CARD GRID */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:24px}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+.card{background:var(--bg2);padding:28px 24px;border-top:3px solid var(--brand)}
+.card h3{font-size:17px;margin-bottom:10px}
+.card p{font-size:14px;color:var(--ink2);line-height:1.6}
+.card ul{list-style:none;margin-top:12px}
+.card ul li{font-size:13.5px;color:var(--ink2);padding:6px 0 6px 18px;position:relative;line-height:1.5;border-bottom:1px solid var(--rule)}
+.card ul li:last-child{border-bottom:none}
+.card ul li::before{content:'>';position:absolute;left:0;color:var(--brand);font-weight:700;font-family:var(--mono);font-size:12px}
+
+/* TWO COL */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:24px}
+@media(max-width:800px){.two{grid-template-columns:1fr}}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+@media(max-width:800px){.about-grid{grid-template-columns:1fr}}
+.about-grid ul{list-style:none}
+.about-grid ul li{padding:10px 0;border-bottom:1px solid var(--rule);font-size:14px;color:var(--ink2)}
+.about-grid ul li:last-child{border-bottom:none}
+
+/* NOTE */
+.note{font-size:12.5px;color:var(--mute);margin-top:12px;line-height:1.5;font-style:normal}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="nav-inner">
+  <div class="nav-brand">Brick <span>&</span> Bolt <span>|</span> Performance Marketing Plan</div>
+  <div class="nav-links">
+    <a href="#summary">Summary</a><a href="#plan">Plan</a><a href="#targeting">Targeting</a><a href="#remarketing">Remarketing</a><a href="#creative">Creative</a><a href="#social">Social</a><a href="#execution">Execution</a>
+  </div>
+</div></nav>
+
+<!-- ===== 1. EXECUTIVE SUMMARY ===== -->
+<div class="slide" id="summary">
+  <span class="tag">Executive Summary</span>
+  <h1>30-Day Performance Marketing Plan for Brick & Bolt</h1>
+  <p class="sub">A ₹1 Crore monthly lead-gen deployment across Google, Meta, Affiliate, Remarketing, Social and LinkedIn — calibrated to lead-to-paid-customer conversion, not CPL.</p>
+
+  <div class="hero-stats">
+    <div class="hero-stat"><div class="v">₹1 Cr</div><div class="l">Monthly lead-gen spend</div></div>
+    <div class="hero-stat"><div class="v">~5,840</div><div class="l">Expected leads/month</div></div>
+    <div class="hero-stat"><div class="v">95–115</div><div class="l">Expected paid customers</div></div>
+    <div class="hero-stat"><div class="v">~₹95K</div><div class="l">Implied CAC (blended)</div></div>
+  </div>
+
+  <div class="two" style="margin-top:40px">
+    <div>
+      <h3>Channel allocation</h3>
+      <table class="t" style="margin-top:8px">
+        <tr><td class="name">Google (Search + PMax + UAC + Re-UAC)</td><td style="font-family:var(--mono);color:var(--brand);font-weight:600">60% — ₹60L</td></tr>
+        <tr><td class="name">Meta (FB + IG only — no Threads, no AN)</td><td style="font-family:var(--mono);color:var(--brand);font-weight:600">25% — ₹25L</td></tr>
+        <tr><td class="name">Affiliate & CPA (InMobi, Affinity, GlobaleMedia, Mobavenue, Click2C)</td><td style="font-family:var(--mono);color:var(--brand);font-weight:600">8% — ₹8L</td></tr>
+        <tr><td class="name">Remarketing (Criteo, RTB House, RevX)</td><td style="font-family:var(--mono);color:var(--brand);font-weight:600">5% — ₹5L</td></tr>
+        <tr><td class="name">Social + LinkedIn (branding/experimental)</td><td style="font-family:var(--mono);color:var(--brand);font-weight:600">2% — ₹2L</td></tr>
+      </table>
+    </div>
+    <div>
+      <h3>Google internal split</h3>
+      <table class="t" style="margin-top:8px">
+        <tr><td class="name">Search (brand + non-brand + city)</td><td style="font-family:var(--mono);font-weight:600">40% of Google</td></tr>
+        <tr><td class="name">PMax / Demand Gen</td><td style="font-family:var(--mono);font-weight:600">10% of Google</td></tr>
+        <tr><td class="name">UAC — App installs</td><td style="font-family:var(--mono);font-weight:600">30% of Google</td></tr>
+        <tr><td class="name">Re-UAC — App reactivation</td><td style="font-family:var(--mono);font-weight:600">20% of Google</td></tr>
+      </table>
+      <p class="note">Affiliate restricted to installs + CPA only. No web CPL from affiliates (low quality).</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 2. THE PLAN (MEDIA PLAN TABLE) ===== -->
+<div class="slide" id="plan">
+  <span class="tag">The ₹1 Crore Media Plan</span>
+  <h2>Channel-level budget, metrics and paid customer forecast</h2>
+  <p class="note" style="margin-bottom:8px">Lead-to-paid rates: Search 1.6–3.2%, Meta 0.4–1.2%, Display/UAC 0.24–0.64%, Affiliate 0.2–0.5%, Remarketing 2.4–4%, Brand search 4–6.4%. Advertiser target: 12% lead-to-appointment.</p>
+
+  <div class="plan-wrap">
+    <table class="plan">
+      <thead><tr>
+        <th>Channel / Campaign</th><th>Budget</th><th>%</th><th>CPM</th><th>CTR</th><th>Clicks</th><th>CPC</th><th>Click>Lead</th><th>Leads</th><th>CPL</th><th>Lead>Paid%</th><th>Paid Cust.</th>
+      </tr></thead>
+      <tbody>
+        <tr class="grp"><td colspan="12">Google — ₹60L (60%)</td></tr>
+        <tr><td class="ch">Search — High intent<small>non-brand + buyer keywords + cost calc</small></td><td class="n">₹24,00,000</td><td class="p">24%</td><td class="n">₹120</td><td class="n">6.5%</td><td class="n">13,000</td><td class="n">₹185</td><td class="n">12%</td><td class="n">1,560</td><td class="n">₹1,540</td><td class="n">2.4%</td><td class="n">~38</td></tr>
+        <tr><td class="ch">Search — Brand defense<small>"brick and bolt" + misspellings</small></td><td class="n">₹4,00,000</td><td class="p">4%</td><td class="n">₹95</td><td class="n">22%</td><td class="n">9,200</td><td class="n">₹43</td><td class="n">20%</td><td class="n">1,840</td><td class="n">₹217</td><td class="n">5.5%</td><td class="n">~101</td></tr>
+        <tr><td class="ch">Search — City + buyer intent<small>"home construction bangalore" etc.</small></td><td class="n">₹12,00,000</td><td class="p">12%</td><td class="n">₹135</td><td class="n">5.8%</td><td class="n">5,150</td><td class="n">₹233</td><td class="n">11%</td><td class="n">566</td><td class="n">₹2,120</td><td class="n">2.0%</td><td class="n">~11</td></tr>
+        <tr><td class="ch">PMax + Demand Gen<small>cross-channel automated</small></td><td class="n">₹6,00,000</td><td class="p">6%</td><td class="n">₹78</td><td class="n">2.1%</td><td class="n">16,150</td><td class="n">₹37</td><td class="n">3.5%</td><td class="n">565</td><td class="n">₹1,062</td><td class="n">0.6%</td><td class="n">~3</td></tr>
+        <tr><td class="ch">UAC — App installs<small>tCPI ₹85</small></td><td class="n">₹18,00,000</td><td class="p">18%</td><td class="n">₹62</td><td class="n">2.4%</td><td class="n">69,700</td><td class="n">₹26</td><td class="n">—</td><td class="n">21,200 inst.</td><td class="n">₹85/inst</td><td class="n">0.4%</td><td class="n">~6</td></tr>
+        <tr><td class="ch">Re-UAC — Reactivation<small>tROAS, lapsed users</small></td><td class="n">₹6,00,000</td><td class="p">6%</td><td class="n">₹70</td><td class="n">2.8%</td><td class="n">24,000</td><td class="n">₹25</td><td class="n">—</td><td class="n">3,400 events</td><td class="n">₹176/ev</td><td class="n">1.2%</td><td class="n">~6</td></tr>
+
+        <tr class="grp"><td colspan="12">Meta — ₹25L (25%)</td></tr>
+        <tr><td class="ch">Lead Gen (FB + IG)<small>no Threads, no Audience Network</small></td><td class="n">₹15,00,000</td><td class="p">15%</td><td class="n">₹140</td><td class="n">1.4%</td><td class="n">15,000</td><td class="n">₹100</td><td class="n">5.5%</td><td class="n">825</td><td class="n">₹1,818</td><td class="n">0.8%</td><td class="n">~7</td></tr>
+        <tr><td class="ch">App Install (FB + IG)<small>tCPI ₹95, lookalikes</small></td><td class="n">₹6,00,000</td><td class="p">6%</td><td class="n">₹95</td><td class="n">1.8%</td><td class="n">11,400</td><td class="n">₹53</td><td class="n">—</td><td class="n">6,300 inst.</td><td class="n">₹95/inst</td><td class="n">0.35%</td><td class="n">~2</td></tr>
+        <tr><td class="ch">Remarketing (FB + IG)<small>site visitors, form abandoners</small></td><td class="n">₹4,00,000</td><td class="p">4%</td><td class="n">₹160</td><td class="n">2.6%</td><td class="n">6,500</td><td class="n">₹62</td><td class="n">9%</td><td class="n">585</td><td class="n">₹684</td><td class="n">2.6%</td><td class="n">~15</td></tr>
+
+        <tr class="grp"><td colspan="12">Affiliate & CPA — ₹8L (8%)</td></tr>
+        <tr><td class="ch">InMobi + Affinity (OEM)<small>CPI campaigns only</small></td><td class="n">₹3,00,000</td><td class="p">3%</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">3,750 inst.</td><td class="n">₹80/inst</td><td class="n">0.25%</td><td class="n">~1</td></tr>
+        <tr><td class="ch">GlobaleMedia + Mobavenue + Click2C<small>CPA-driven install/event</small></td><td class="n">₹3,00,000</td><td class="p">3%</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">3,000 events</td><td class="n">₹100/ev</td><td class="n">0.30%</td><td class="n">~1</td></tr>
+        <tr><td class="ch">Aggregator leads<small>99acres, MagicBricks — qualified packs</small></td><td class="n">₹2,00,000</td><td class="p">2%</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">600</td><td class="n">₹333</td><td class="n">0.5%</td><td class="n">~3</td></tr>
+
+        <tr class="grp"><td colspan="12">Remarketing Networks — ₹5L (5%)</td></tr>
+        <tr><td class="ch">Criteo — Display retargeting</td><td class="n">₹2,00,000</td><td class="p">2%</td><td class="n">₹85</td><td class="n">0.9%</td><td class="n">21,200</td><td class="n">₹9.4</td><td class="n">3.2%</td><td class="n">680</td><td class="n">₹294</td><td class="n">2.8%</td><td class="n">~19</td></tr>
+        <tr><td class="ch">RTB House — Programmatic</td><td class="n">₹2,00,000</td><td class="p">2%</td><td class="n">₹95</td><td class="n">0.7%</td><td class="n">14,700</td><td class="n">₹13.6</td><td class="n">3.0%</td><td class="n">440</td><td class="n">₹455</td><td class="n">3.2%</td><td class="n">~14</td></tr>
+        <tr><td class="ch">RevX — App retargeting</td><td class="n">₹1,00,000</td><td class="p">1%</td><td class="n">₹110</td><td class="n">1.4%</td><td class="n">6,400</td><td class="n">₹15.6</td><td class="n">—</td><td class="n">1,950 events</td><td class="n">₹51/ev</td><td class="n">1.5%</td><td class="n">~3</td></tr>
+
+        <tr class="grp"><td colspan="12">Social + LinkedIn — ₹2L (2%) — Branding</td></tr>
+        <tr><td class="ch">LinkedIn — Branding/experimental<small>not lead-gen ROI</small></td><td class="n">₹1,50,000</td><td class="p">1.5%</td><td class="n">₹420</td><td class="n">0.55%</td><td class="n">1,960</td><td class="n">₹77</td><td class="n">5%</td><td class="n">98</td><td class="n">₹1,530</td><td class="n">1.5%</td><td class="n">~1</td></tr>
+        <tr><td class="ch">Reddit + Twitter — Awareness<small>experimental</small></td><td class="n">₹50,000</td><td class="p">0.5%</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr>
+      </tbody>
+      <tfoot><tr>
+        <td>Total monthly</td><td class="n">₹1,00,00,000</td><td class="n">100%</td><td></td><td></td><td class="n">~213K</td><td class="n">~₹47</td><td></td><td class="n">~5,840 leads + 34,650 installs</td><td class="n">~₹1,725</td><td class="n">~1.7%</td><td class="n">~95–115</td>
+      </tr></tfoot>
+    </table>
+  </div>
+</div>
+
+<!-- ===== 3. TARGETING ===== -->
+<div class="slide" id="targeting">
+  <span class="tag">Targeting Strategy</span>
+  <h2>City allocation, audience layers and search keywords</h2>
+  <p class="sub">Budget allocated across all 10 cities where Brick & Bolt currently operates. No spend outside serviceable cities.</p>
+
+  <table class="t">
+    <thead><tr><th>City</th><th>Budget %</th><th>Key pincodes / areas</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td class="name">Bengaluru</td><td style="font-family:var(--mono);color:var(--brand);font-weight:600">25%</td><td>560001–560103, Koramangala, Whitefield, Sarjapur, HSR, Electronic City, Devanahalli</td><td>Strongest market. IT professionals 28–45. Plot owners 30x40/30x50. HH income ₹15L+.</td></tr>
+      <tr><td class="name">Delhi</td><td style="font-family:var(--mono);color:var(--brand);font-weight:600">8%</td><td>110001–110096</td><td>Separate campaign from NCR suburbs. HH income ₹20L+.</td></tr>
+      <tr><td class="name">Gurugram</td><td style="font-family:var(--mono);color:var(--brand);font-weight:600">6%</td><td>122001–122018</td><td>NRI audience strong. Premium segment.</td></tr>
+      <tr><td class="name">Noida</td><td style="font-family:var(--mono);color:var(--brand);font-weight:600">5%</td><td>201301–201310</td><td>Plot-heavy areas in Greater Noida/Noida Extension.</td></tr>
+      <tr><td class="name">Faridabad</td><td style="font-family:var(--mono);color:var(--brand);font-weight:600">3%</td><td>121001–121010</td><td>Lower AOV. Test budget.</td></tr>
+      <tr><td class="name">Ghaziabad</td><td style="font-family:var(--mono);color:var(--brand);font-weight:600">3%</td><td>201001–201014</td><td>Emerging. Test budget.</td></tr>
+      <tr><td class="name">Hyderabad</td><td style="font-family:var(--mono);color:var(--brand);font-weight:600">15%</td><td>500001–500096, Gachibowli, Kondapur, Miyapur, LB Nagar</td><td>IT corridor. Telugu-language creative needed for scale.</td></tr>
+      <tr><td class="name">Chennai</td><td style="font-family:var(--mono);color:var(--brand);font-weight:600">12%</td><td>600001–600119, OMR, ECR, Tambaram, Porur</td><td>Land ownership culture. Tamil creative needed. Plot sizes 1200–2400 sqft.</td></tr>
+      <tr><td class="name">Pune</td><td style="font-family:var(--mono);color:var(--brand);font-weight:600">10%</td><td>411001–411062, Kothrud, Baner, Hinjawadi, PCMC</td><td>IT + auto corridor. Younger plot owners.</td></tr>
+      <tr><td class="name">Mysuru</td><td style="font-family:var(--mono);color:var(--brand);font-weight:600">4%</td><td>570001–570029</td><td>Smaller market. Heritage/retirement homes. Lower AOV.</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Note: All spend restricted to the 10 cities above where Brick & Bolt has live contractor supply. No Tier-2 expansion spend until supply is confirmed.</p>
+
+  <h3 style="margin-top:40px">Audience targeting layers</h3>
+  <div class="cards" style="margin-top:16px">
+    <div class="card"><h3>Demographics</h3><ul><li>Age 28–55 (primary), 55–65 (retirement builders)</li><li>Household income ₹15L+ (₹25L+ for Luxury/Commercial)</li><li>Homeowners / plot owners (Google affinity + in-market)</li><li>NRI audiences via language, location history, interest signals</li></ul></div>
+    <div class="card"><h3>Intent signals</h3><ul><li>Searched construction cost / house plans / BHK plans</li><li>Visited competitor sites (WeHouse, NoBroker Build, Kolo)</li><li>Downloaded home design / architecture apps</li><li>Visited 99acres/MagicBricks plot listings</li><li>Used B&B cost calculator but didn't submit form</li></ul></div>
+    <div class="card"><h3>Exclusions</h3><ul><li>Age under 24</li><li>Students / entry-level job titles (LinkedIn)</li><li>Apartment/flat seekers</li><li>Cities without confirmed contractor supply</li><li>Existing B&B customers (suppress via CRM match)</li></ul></div>
+  </div>
+
+  <h3 style="margin-top:48px">Search keyword strategy — 8 theme buckets</h3>
+  <p class="note" style="margin-bottom:16px">CPC data from Google Keyword Planner, India, Apr 2025–Mar 2026. 2,704 keyword ideas for bricknbolt.com domain.</p>
+  <table class="t">
+    <thead><tr><th>Theme</th><th>Example keywords</th><th>Volume</th><th>CPC range</th><th>Competition</th><th>Strategy</th></tr></thead>
+    <tbody>
+      <tr><td class="name">1. Cost / estimator</td><td>cost to build a house, home construction cost, calculate construction cost, house cost estimator</td><td>10K–100K</td><td>₹11–52</td><td>Low</td><td>Max budget. Route to Cost Calculator LP with form-gate. Biggest underpriced opportunity.</td></tr>
+      <tr><td class="name">2. Floor plan / BHK</td><td>2 bhk building plan, 3 bhk building plan, 30x40 house plans, vastu home plans, duplex plan</td><td>10K–100K</td><td>₹4–143</td><td>Low</td><td>Floor plan PDF as lead magnet. City-specific variants.</td></tr>
+      <tr><td class="name">3. Brand defense</td><td>brick and bolt, brickn bolt, brick&bolt, brick and bolt bangalore</td><td>10K–100K</td><td>₹27–221</td><td>Medium</td><td>Exact match on core. Must hold position 1. Monitor "complaints" queries.</td></tr>
+      <tr><td class="name">4. City + construction</td><td>home construction bangalore, contractors in bangalore, building contractor chennai</td><td>1K–10K</td><td>₹23–200</td><td>Low–Med</td><td>City-specific ad groups. Dynamic keyword insertion. City-specific LP.</td></tr>
+      <tr><td class="name">5. Sqft cost / rate</td><td>construction cost per sqft, construction rate per sqft, 1000 sq ft house cost</td><td>1K–10K</td><td>₹13–100</td><td>Low–Med</td><td>Route to cost estimator. Headline must include starting price to prequalify.</td></tr>
+      <tr><td class="name">6. Specific build types</td><td>3 bhk duplex, 1 bhk building plan, compound wall construction, small duplex house</td><td>1K–10K</td><td>₹4–73</td><td>Low</td><td>Cheap CPCs, high specificity. Commercial segment = separate campaign.</td></tr>
+      <tr><td class="name">7. Material / process</td><td>cement varieties, types cement, residential construction</td><td>10K–100K</td><td>₹5–57</td><td>Low</td><td>Top-funnel retargeting pool. Blog/content LP. Don't optimize for form-fills.</td></tr>
+      <tr><td class="name">8. NRI + premium</td><td>build house in india from USA, NRI home construction, luxury villa construction</td><td>100–1K</td><td>₹30–150 est.</td><td>Medium</td><td>English only. Premium package LP (₹3,990/sqft). Escrow + remote tracking as hooks.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ===== 4. REMARKETING ===== -->
+<div class="slide" id="remarketing" style="background:var(--navy);color:#eee">
+  <span class="tag" style="color:var(--brand)">Remarketing Plan</span>
+  <h2 style="color:#fff">6 retargeting cohorts for a 6–12 month decision cycle</h2>
+  <p style="color:rgba(255,255,255,.7);max-width:800px;margin-bottom:24px">Channels: Meta custom audiences, Criteo, RTB House, RevX, Google Customer Match. Budget: ₹5L/month remarketing networks + ₹4L Meta remarketing.</p>
+  <table class="t" style="background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.15)">
+    <thead><tr><th style="background:rgba(255,255,255,.1);color:#fff">Cohort</th><th style="background:rgba(255,255,255,.1);color:#fff">Audience</th><th style="background:rgba(255,255,255,.1);color:#fff">Creative strategy</th><th style="background:rgba(255,255,255,.1);color:#fff">Channel</th></tr></thead>
+    <tbody style="color:rgba(255,255,255,.85)">
+      <tr><td style="border-color:rgba(255,255,255,.1)"><strong>1. Dormant installs</strong></td><td style="border-color:rgba(255,255,255,.1)">Installed but never registered</td><td style="border-color:rgba(255,255,255,.1)">"Complete your profile — see your cost estimate." Push + display.</td><td style="border-color:rgba(255,255,255,.1)">RevX, Re-UAC, Meta</td></tr>
+      <tr><td style="border-color:rgba(255,255,255,.1)"><strong>2. Signed up, no call</strong></td><td style="border-color:rgba(255,255,255,.1)">Registered but no Stage 1</td><td style="border-color:rgba(255,255,255,.1)">Testimonial video + "Your free consultation is waiting" + urgency.</td><td style="border-color:rgba(255,255,255,.1)">Meta, Criteo, push</td></tr>
+      <tr><td style="border-color:rgba(255,255,255,.1)"><strong>3. Call done, no meeting</strong></td><td style="border-color:rgba(255,255,255,.1)">First call done, no meeting booked</td><td style="border-color:rgba(255,255,255,.1)">3D render teaser + escrow explainer + recap.</td><td style="border-color:rgba(255,255,255,.1)">WhatsApp, email, Meta</td></tr>
+      <tr><td style="border-color:rgba(255,255,255,.1)"><strong>4. Quotation drop-offs</strong></td><td style="border-color:rgba(255,255,255,.1)">Got quotation, didn't book</td><td style="border-color:rgba(255,255,255,.1)">"Compare your quote vs local contractors" + BoQ breakdown + delay refund.</td><td style="border-color:rgba(255,255,255,.1)">RTB House, Criteo, Meta, WhatsApp</td></tr>
+      <tr><td style="border-color:rgba(255,255,255,.1)"><strong>5. Site visitors</strong></td><td style="border-color:rgba(255,255,255,.1)">Browsed 2+ pages, no form fill</td><td style="border-color:rgba(255,255,255,.1)">Advertorial retargeting + cost calculator + city testimonial.</td><td style="border-color:rgba(255,255,255,.1)">Criteo, RTB House, Meta, Google Display</td></tr>
+      <tr><td style="border-color:rgba(255,255,255,.1)"><strong>6. Calculator users</strong></td><td style="border-color:rgba(255,255,255,.1)">Used cost calc, no lead form</td><td style="border-color:rgba(255,255,255,.1)">Personalized: "Your 30x40 home in [area] — here's the breakdown."</td><td style="border-color:rgba(255,255,255,.1)">Meta, Google RLSA, WhatsApp</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ===== 5. AD COPIES & VIDEO SCRIPTS ===== -->
+<div class="slide" id="creative">
+  <span class="tag">Recommended Ad Copies & Video Scripts</span>
+  <h2>Search headlines, Meta ad frameworks and video concepts</h2>
+  <div class="cards">
+    <div class="card"><h3>Google Search — Cost hooks</h3><ul><li>How Much Does a 30x40 Home Cost in 2026?</li><li>Build Cost Starting ₹1,940/Sqft — No Hidden Charges</li><li>Home Construction Costs Near You May Surprise You</li><li>Don't Overpay — Compare Quotes Free</li><li>What Does a 3BHK Really Cost to Build?</li><li>Calculate Your Home Cost — 60 Seconds</li></ul></div>
+    <div class="card"><h3>Google Search — Trust hooks</h3><ul><li>Your Contractor Gets Paid Only After Work Is Verified</li><li>470+ Quality Checks Per Floor — QASCON System</li><li>Hidden Costs Could Hurt Your Budget — Free Estimate</li><li>Don't Start Building Until You See This</li><li>We Delay? You Get 2% Back. No Questions.</li><li>100% Money Safety — ESCROW Payments</li></ul></div>
+    <div class="card"><h3>Google Search — Social proof</h3><ul><li>10,000+ Families Trusted Us With Their Home</li><li>Rated 4.1 on Google Play — See Why</li><li>From Plot to Home in 240 Days</li><li>Backed by Accel & Sequoia</li><li>15-Year Structural Warranty</li></ul></div>
+  </div>
+
+  <h3 style="margin-top:40px">Meta ad frameworks</h3>
+  <div class="cards">
+    <div class="card"><h3>Story / advertorial</h3><p><strong>Hook:</strong> "I lost ₹14 lakhs to a contractor who disappeared. Here's what I'd do differently in 2026."</p><p>Routes to editorial-style prelander that warms cold traffic before the form.</p></div>
+    <div class="card"><h3>Comparison hook</h3><p><strong>Hook:</strong> "We compared 7 construction companies. Only one offered ESCROW + 470 quality checks + delay refund."</p><p>Self-qualifies active shoppers. Routes to comparison LP.</p></div>
+    <div class="card"><h3>Calculator / tool</h3><p><strong>Hook:</strong> "Enter your plot size — get an instant cost estimate in 60 seconds. No calls, no spam."</p><p>Tool-as-lead-magnet. Interactive. Pre-qualifies on plot size.</p></div>
+  </div>
+
+  <h3 style="margin-top:40px">Video scripts (30s–60s)</h3>
+  <div class="cards">
+    <div class="card"><h3>Script 1 — "The Stop"</h3><p><strong>0–3s:</strong> Hand up. "STOP. Don't hire a contractor until you see this."</p><p><strong>3–15s:</strong> "90% of home construction projects have cost overruns of up to 60%."</p><p><strong>15–25s:</strong> "Brick & Bolt: ESCROW payments, 470+ quality checks, 2% delay refund."</p><p><strong>25–30s:</strong> "Free consultation. 60 seconds."</p></div>
+    <div class="card"><h3>Script 2 — "3D Walkthrough"</h3><p><strong>0–3s:</strong> App screen recording opening.</p><p><strong>3–12s:</strong> 3D render > under-construction > completed home (same CRN).</p><p><strong>12–22s:</strong> "Real-time tracking. 470+ checks. Escrow. On your phone."</p><p><strong>22–30s:</strong> "10,000+ families. Check your city."</p></div>
+    <div class="card"><h3>Script 3 — "Testimonial"</h3><p><strong>0–5s:</strong> Real customer on camera. "After 30 years in the Navy, I built my home."</p><p><strong>5–20s:</strong> "I was terrified. But B&B showed every rupee, every check, every photo."</p><p><strong>20–30s:</strong> Pan across finished home. "No surprises."</p></div>
+  </div>
+</div>
+
+<!-- ===== 6. LANDING PAGE STRATEGY ===== -->
+<div class="slide" id="lp">
+  <span class="tag">Landing Page Strategy</span>
+  <h2>Three LP types, city-dynamic, with advertorial as the secret weapon</h2>
+  <div class="cards">
+    <div class="card"><h3>Advertorial prelander</h3><p>Editorial "Bangalore Insider" style. First-person story > solution > soft CTA. Deployed on GitHub Pages. Mobile-first.</p><ul><li>Source: Meta cold audiences, Google Display</li><li>Target CVR: 6–12% (vs 2–4% direct LP)</li><li>A/B test 3–5 headline variants per city</li><li>City-dynamic (pincode in URL > city in headline)</li></ul></div>
+    <div class="card"><h3>Cost calculator LP</h3><p>Interactive: plot size + city + BHK + budget > instant estimate > form-gate for detailed quote.</p><ul><li>Source: Google Search (cost/estimator keywords)</li><li>Target CVR: 15–25%</li><li>Pre-qualifies on plot size + city + budget</li><li>Self-serve feel reduces anxiety</li></ul></div>
+    <div class="card"><h3>City-specific direct LP</h3><p>Enhanced /ce/home-construction-in-[city] with city testimonials, city pricing, pincode checker, dynamic headline.</p><ul><li>Source: Google Search (city+intent, brand)</li><li>Keyword insertion in headline</li><li>Pincode dropdown replacing free-text</li><li>City-specific testimonials (not just Bangalore)</li></ul></div>
+  </div>
+</div>
+
+<!-- ===== 7. SOCIAL ===== -->
+<div class="slide" id="social">
+  <span class="tag">Social Channel Audit & Plan</span>
+  <h2>Current presence and recommendations</h2>
+  <table class="t">
+    <thead><tr><th>Platform</th><th>Handle</th><th>Followers</th><th>Status</th><th>Recommendation</th></tr></thead>
+    <tbody>
+      <tr><td class="name">Instagram</td><td>@bricknboltofficial</td><td>200K</td><td><span class="tag-sm medium">Strong</span></td><td>Continue Reels + customer stories. City-specific content. Run lead-gen ads from this handle.</td></tr>
+      <tr><td class="name">Facebook</td><td>Brick&Bolt</td><td>22K</td><td><span class="tag-sm medium">Active</span></td><td>Post customer stories 3x/week. Community Q&A live sessions. Reels format.</td></tr>
+      <tr><td class="name">LinkedIn</td><td>Brick&Bolt</td><td>88K+</td><td><span class="tag-sm high">Mixed</span></td><td>Strong count but public negative reviews visible. Use for HNI/NRI targeting, branding. Run experimental budget (₹1.5L/mo). Respond to all negative reviews within 24h.</td></tr>
+      <tr><td class="name">YouTube</td><td>@Brick-n-Bolt</td><td>12K</td><td><span class="tag-sm high">Underused</span></td><td>Needs consistent uploads: testimonial series, 3D walkthroughs, "cost of construction in [city]" SEO videos. Massive organic opportunity.</td></tr>
+      <tr><td class="name">Twitter/X</td><td>@bricknbolt</td><td>3.2K</td><td><span class="tag-sm high">Low</span></td><td>Maintain for brand protection. ₹0 paid spend. Auto-crosspost from Instagram/LinkedIn.</td></tr>
+      <tr><td class="name">Reddit</td><td>—</td><td>—</td><td><span class="tag-sm critical">Absent</span></td><td>r/bangalore, r/india, r/IndianRealEstate have active construction discussions. Organic participation recommended. No ads.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ===== 8. APP INSTALL FUNNEL ===== -->
+<div class="slide" id="appfunnel">
+  <span class="tag">App Install Funnel</span>
+  <h2>Install to booking — drop-off points and fixes</h2>
+  <table class="t">
+    <thead><tr><th>Stage</th><th>Conv. %</th><th>Per 10K installs</th><th>Drop-off reason</th><th>Fix</th></tr></thead>
+    <tbody>
+      <tr><td class="name">Install > Open</td><td>70%</td><td>7,000</td><td>30% never open after install</td><td>Day-0 push. Deep link from ad to city/package page.</td></tr>
+      <tr><td class="name">Open > Registration</td><td>55%</td><td>3,850</td><td>OTP friction + server errors (2x failures in live test)</td><td>Fix OTP reliability. Allow browsing without registration.</td></tr>
+      <tr><td class="name">Registration > Profile</td><td>75%</td><td>2,890</td><td>5-field form, free-text pincode</td><td>Pincode autocomplete. Remove email (make optional). GPS pre-fill.</td></tr>
+      <tr><td class="name">Profile > Mid-funnel</td><td>40%</td><td>1,155</td><td>Slow app, limited content, empty states</td><td>Surface floor plans + cost estimator on home screen. Day-1 push notification.</td></tr>
+      <tr><td class="name">Mid-funnel > Callback</td><td>25%</td><td>290</td><td>Big decision — need trust before committing</td><td>Testimonials prominent. "What happens in first call?" explainer. Low-commitment option.</td></tr>
+      <tr><td class="name">Callback > Booking</td><td>15%</td><td>43</td><td>5-stage funnel. Trust erodes at quotation if pricing feels high.</td><td>Surface BoQ breakdown earlier. Escrow explainer. "Compare vs local contractor" tool.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ===== 9. APP & WEBSITE RECOMMENDATIONS ===== -->
+<div class="slide" id="recs">
+  <span class="tag">App & Website Recommendations</span>
+  <h2>Priority fixes to protect paid-traffic ROI</h2>
+  <table class="t">
+    <thead><tr><th>#</th><th>Issue</th><th>Impact</th><th>Recommendation</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td class="name">OTP server errors during registration</td><td><span class="tag-sm critical">Critical</span></td><td>Fix server reliability. Every failed OTP = lost paid lead. #1 funnel leak.</td></tr>
+      <tr><td>2</td><td class="name">Commercial CTA crashes the app</td><td><span class="tag-sm critical">Critical</span></td><td>Fix immediately. Spending on Meta ads for commercial traffic to a button that crashes.</td></tr>
+      <tr><td>3</td><td class="name">App performance lag</td><td><span class="tag-sm high">High</span></td><td>Multi-second load times kill trust for a "tech-enabled" brand. Performance audit needed.</td></tr>
+      <tr><td>4</td><td class="name">No vernacular / regional language support</td><td><span class="tag-sm high">High</span></td><td>Add Hindi, Tamil, Telugu, Marathi, Kannada. Essential for non-metro audiences and scale.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ===== 10. ASSUMPTIONS ===== -->
+<div class="slide" id="assumptions" style="background:var(--bg2)">
+  <span class="tag">Assumptions & Sources</span>
+  <h2>What is verified vs estimated</h2>
+  <div class="two">
+    <div>
+      <h3>Verified data</h3>
+      <ul style="list-style:none;margin-top:12px">
+        <li style="padding:8px 0;border-bottom:1px solid var(--rule);font-size:14px">Google Keyword Planner — search volumes + CPC ranges (India, Apr 2025–Mar 2026)</li>
+        <li style="padding:8px 0;border-bottom:1px solid var(--rule);font-size:14px">Google Ads Transparency Centre — ~500 active ads</li>
+        <li style="padding:8px 0;border-bottom:1px solid var(--rule);font-size:14px">Meta Ad Library — 320 active ads</li>
+        <li style="padding:8px 0;border-bottom:1px solid var(--rule);font-size:14px">Live app test — install, registration, browse on iOS (bugs documented)</li>
+        <li style="padding:8px 0;font-size:14px">Website + LP audit — direct observation</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Educated estimates (need calibration)</h3>
+      <ul style="list-style:none;margin-top:12px">
+        <li style="padding:8px 0;border-bottom:1px solid var(--rule);font-size:14px">CPL/CPC/CTR per campaign — Indian B2C high-ticket benchmarks, calibrated down 20% from US baselines</li>
+        <li style="padding:8px 0;border-bottom:1px solid var(--rule);font-size:14px">Lead-to-paid rates — Search 1.6–3.2%, Meta 0.4–1.2%, Affiliate 0.2–0.5%, Remarketing 2.4–4%</li>
+        <li style="padding:8px 0;border-bottom:1px solid var(--rule);font-size:14px">App funnel drop-offs — industry standard estimates</li>
+        <li style="padding:8px 0;border-bottom:1px solid var(--rule);font-size:14px">City-level conversion rates — proportional to B&B city maturity</li>
+        <li style="padding:8px 0;font-size:14px">Lead-to-appointment target: 12% (Media.net B2C benchmark)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 11. 30-DAY EXECUTION ===== -->
+<div class="slide" id="execution">
+  <span class="tag">30-Day Execution Plan</span>
+  <h2>Week-by-week rollout</h2>
+  <table class="t">
+    <thead><tr><th style="width:12%">Week</th><th style="width:20%">Focus</th><th>Actions</th><th style="width:25%">Outcome</th></tr></thead>
+    <tbody>
+      <tr><td class="name">Week 1</td><td>Audit</td><td>Pull 90-day account data. Audit CPL/SQL/CAC by city + channel. Listen to 20 lead calls. Verify GA4, Meta CAPI, AppsFlyer setup. Map offline conversion sync status.</td><td>Baseline documented. Tracking gaps identified.</td></tr>
+      <tr><td class="name">Week 2</td><td>Fix bleeders</td><td>Pause bottom 15% spend (zero-SQL producers). Kill duplicate ad sets. Fix offline conversion sync (CRM > Google + Meta). Ship V1 advertorial prelander. Fix LP pincode field.</td><td>15–25% CPL improvement. V1 prelander A/B testing.</td></tr>
+      <tr><td class="name">Week 3</td><td>Restructure</td><td>City-level budget reset. Separate residential vs commercial campaigns. Launch keyword themes 1–4. Set up 6 remarketing cohorts. Launch Criteo + RTB House.</td><td>Structure matches economics. Remarketing live. Dashboard running.</td></tr>
+      <tr><td class="name">Week 4</td><td>Scale</td><td>2–3x budget on top performers. Launch LinkedIn branding. Ship V2 prelander + 3 video creatives. Lock weekly review cadence with sales + leadership.</td><td>CAC trending down. Team rhythm set. Ready to 2x in Month 2.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ===== 12. ABOUT ME ===== -->
+<div class="slide" id="about" style="background:var(--navy);color:#eee">
+  <span class="tag" style="color:var(--brand)">About</span>
+  <h2 style="color:#fff;margin-bottom:32px">Punyasloka Das</h2>
+  <div class="about-grid">
+    <div>
+      <p style="font-size:15px;line-height:1.7;color:rgba(255,255,255,.8);margin-bottom:20px"><strong style="color:#fff">Currently:</strong> Senior Manager, Campaign Management at Media.net. Managing $200K+/month across Google, Meta, Bing, TikTok, and programmatic — 6 US verticals including education, automotive, insurance, mortgage, home services, pharma.</p>
+      <p style="font-size:15px;line-height:1.7;color:rgba(255,255,255,.8);margin-bottom:20px"><strong style="color:#fff">Previously:</strong> Unacademy (5.5 years). Owned ₹25Cr/month lead-gen budgets — 30% of company revenue, 60% of lead volume. 30% MoM acquisition growth for 12 consecutive months. Led AppsFlyer MMP onboarding. Promoted 3x in 18 months.</p>
+      <p style="font-size:15px;line-height:1.7;color:rgba(255,255,255,.8)"><strong style="color:#fff">Why Brick & Bolt:</strong> The construction funnel is structurally identical to what I run today — high-ticket, sales-assisted, trust-driven B2C lead-gen. The skills transfer directly.</p>
+    </div>
+    <div>
+      <h3 style="color:rgba(255,255,255,.5);font-size:11px;font-family:var(--mono);text-transform:uppercase;letter-spacing:2px;margin-bottom:16px;font-weight:500">Key achievements</h3>
+      <ul>
+        <li style="color:rgba(255,255,255,.85);border-color:rgba(255,255,255,.12)">₹25Cr/month lead-gen at Unacademy — largest in Indian edtech</li>
+        <li style="color:rgba(255,255,255,.85);border-color:rgba(255,255,255,.12)">Built Media.net campaigns from $0 > $200K+/month</li>
+        <li style="color:rgba(255,255,255,.85);border-color:rgba(255,255,255,.12)">Education CPL: $420 > $170 on Google Search</li>
+        <li style="color:rgba(255,255,255,.85);border-color:rgba(255,255,255,.12)">SNHU advertiser account grown 7x on lead quality</li>
+        <li style="color:rgba(255,255,255,.85);border-color:rgba(255,255,255,.12)">Built and led 4-person performance team from scratch</li>
+        <li style="color:rgba(255,255,255,.85);border-color:rgba(255,255,255,.12)">Best Educational Use of Social Media — Indian Education Awards 2019</li>
+      </ul>
+      <div style="display:flex;gap:32px;margin-top:24px;flex-wrap:wrap">
+        <div><div style="font-family:var(--mono);font-size:10px;text-transform:uppercase;letter-spacing:2px;color:rgba(255,255,255,.4);margin-bottom:4px">Email</div><div style="font-size:14px;color:#fff">punyaslokdas@gmail.com</div></div>
+        <div><div style="font-family:var(--mono);font-size:10px;text-transform:uppercase;letter-spacing:2px;color:rgba(255,255,255,.4);margin-bottom:4px">Phone</div><div style="font-size:14px;color:#fff">+91-8895593796</div></div>
+        <div><div style="font-family:var(--mono);font-size:10px;text-transform:uppercase;letter-spacing:2px;color:rgba(255,255,255,.4);margin-bottom:4px">Location</div><div style="font-size:14px;color:#fff">Bengaluru, India</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer style="padding:32px;text-align:center;font-family:var(--mono);font-size:11px;color:var(--mute);letter-spacing:1px">PREPARED BY PUNYASLOKA DAS — MAY 2026 — FOR BRICK & BOLT</footer>
+</body>
+</html>
